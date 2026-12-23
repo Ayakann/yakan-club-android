@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/full_name"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Full Name" />
+
+    <EditText
+        android:id="@+id/membership_type"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Membership Type" />
+
+    <EditText
+        android:id="@+id/join_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Join Date" />
+
+    <EditText
+        android:id="@+id/renewal_date"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Renewal Date" />
+
+    <EditText
+        android:id="@+id/membership_fee"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Membership Fee" />
+
+    <Button
+        android:id="@+id/save_button"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Save" />
+
+</LinearLayout>
